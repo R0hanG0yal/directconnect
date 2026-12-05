@@ -1,0 +1,20 @@
+DirectLink License
+
+Copyright (c) 2026 Rohan Goyal. All rights reserved.
+
+1. Source Code
+The source code and internal implementation of DirectLink are proprietary and
+confidential. Viewing this repository or downloading release artifacts does not
+grant any license to copy, reverse engineer, decompile, modify, redistribute,
+or create derivative works from the software.
+
+2. Prebuilt Binaries
+Prebuilt releases distributed officially via GitHub Releases for DirectLink may
+be downloaded and used free of charge for personal, non-commercial use on your
+own Windows and Android devices. Redistribution or commercial bundling without
+prior written permission from the author is prohibited.
+
+3. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
