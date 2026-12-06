@@ -89,3 +89,10 @@ This repository hosts project documentation, issue tracking, and prebuilt releas
 - **Redundant Background Tunnel Relay Sync**: Improved away-path reliability with redundant background relay orchestration for uninterrupted notifications, clipboard sync, and remote triggers off LAN.
 - **Pinned TLS + Wake Watchdog Recovery**: Hardened pinned TLS connection handshakes alongside automated wake/network watchdog recovery when switching between Wi-Fi and mobile data or resuming from sleep.
 - **Space Black + 3D Titanium Notification Branding**: Updated desktop and Android notification styling with the unified Space Black and 3D Titanium visual identity.
+
+---
+
+## Background Reliability Tips
+
+- **Android Battery Optimization**: Set battery usage for **DirectLink** to **Unrestricted** in Android App Info so the foreground sync service and wake listeners stay active in the background.
+- **Windows Tray App**: Keep `DirectLink.exe` running in the Windows system tray (with startup enabled if desired) so away-path tunnel sync and remote wakeups remain available off LAN.
