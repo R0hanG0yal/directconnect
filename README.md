@@ -81,3 +81,11 @@ Download the latest release from [GitHub Releases](https://github.com/R0hanG0yal
 ## Downloads & Usage Notice
 
 This repository hosts project documentation, issue tracking, and prebuilt releases only; application source code is not public. See [LICENSE](LICENSE) for full terms.
+
+---
+
+## Recent Updates (v1.0.x)
+
+- **Redundant Background Tunnel Relay Sync**: Improved away-path reliability with redundant background relay orchestration for uninterrupted notifications, clipboard sync, and remote triggers off LAN.
+- **Pinned TLS + Wake Watchdog Recovery**: Hardened pinned TLS connection handshakes alongside automated wake/network watchdog recovery when switching between Wi-Fi and mobile data or resuming from sleep.
+- **Space Black + 3D Titanium Notification Branding**: Updated desktop and Android notification styling with the unified Space Black and 3D Titanium visual identity.
